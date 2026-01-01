@@ -1,0 +1,41 @@
+show databases;
+use sys;
+show tables;
+
+CREATE TABLE Studentss(
+  StudentID INT PRIMARY KEY,
+  Name VARCHAR(255),
+  Department VARCHAR(255),
+  Marks DECIMAL(5,2)
+);
+
+CREATE TABLE Employees (
+  EmployeeID INT PRIMARY KEY,
+  Name VARCHAR(255),
+  Salary DECIMAL(10,2)
+)
+
+INSERT INTO Student(StudentssID, Name, Department, Marks)
+VALUES
+(1, 'John Doe', 'CSE', 85.00),
+(2, 'Jane Smith', 'ECE', 90.00),
+(3, 'Bob Johnson', 'CSE', 78.00),
+(4, 'Alice Brown', 'MECH', 92.00),
+(5, 'Mike Davis', 'CSE', 95.00);
+
+
+INSERT INTO Employees (EmployeeID, Name, Salary)
+VALUES
+(1, 'John', 25000.00),
+(2, 'Jane ', 35000.00),
+(3, 'Bob ', 20000.00),
+(4, 'Alice', 40000.00),
+(5, 'Mike ', 30000.00);
+
+SELECT *
+FROM Students
+WHERE Marks > 50 AND Department = 'CSE';
+
+SELECT *
+FROM Employees
+WHERE Salary BETWEEN 20000 AND 40000;
